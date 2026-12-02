@@ -1,0 +1,133 @@
+/* Thiết lập chung cho toàn bộ trang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f4;
+    color: #2d3436;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Định dạng phần đầu trang */
+header {
+    background-color: #1b6b3a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.khau-hieu {
+    font-style: italic;
+    margin: 8px 0 15px 0;
+    color: #d8f3dc;
+}
+
+/* Thanh điều hướng */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #b7e4c7;
+}
+
+/* Khung nội dung chính căn giữa */
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+/* Các khối nội dung (Áp dụng Box Model: padding, border, margin) */
+.khung-noi-dung {
+    background-color: #ffffff;
+    border: 1px solid #b7e4c7;
+    border-left: 6px solid #2d6a4f;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #1b6b3a;
+    margin-top: 0;
+}
+
+/* Định dạng Bảng phân loại rác */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #95d5b2;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2d6a4f;
+    color: white;
+}
+
+/* Lớp màu sắc nhận diện thùng rác */
+.mau-xanh {
+    color: #1b6b3a;
+    font-weight: bold;
+}
+
+.mau-vang {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.mau-xam {
+    color: #4b5563;
+    font-weight: bold;
+}
+
+/* Định dạng Biểu mẫu (Form) */
+input[type="text"], textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #95d5b2;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+
+button {
+    background-color: #1b6b3a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2d6a4f;
+}
+
+/* Định dạng chân trang */
+footer {
+    background-color: #1b6b3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #d8f3dc;
+}
